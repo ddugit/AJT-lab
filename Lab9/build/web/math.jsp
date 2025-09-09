@@ -23,6 +23,7 @@
             
               Cookie name1 = new Cookie("num1","prithviraj");
               Cookie  name2 = new Cookie("num2","vasu");
+              HttpSession ht = new HttpSession();
               response.addCookie(name1);
               response.addCookie(name2);
               response.sendRedirect("successful.jsp");
