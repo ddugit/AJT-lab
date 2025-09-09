@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app version="3.1" xmlns="http://xmlns.jcp.org/xml/ns/javaee">
+    <!-- Context-wide parameter -->
+    <context-param>
+        <param-name>contextParam</param-name>
+        <param-value>This value comes from ServletContext</param-value>
+    </context-param>
+    <!-- Servlet declaration -->
+    <servlet>
+        <servlet-name>MyServlet</servlet-name>
+        <servlet-class>com.example.MyServlet</servlet-class>
+        <init-param>
+            <param-name>configParam</param-name>
+            <param-value>This value comes from ServletConfig</param-value>
+        </init-param>
+    </servlet>
+    <!-- Servlet mapping -->
+    <servlet>
+        <servlet-name>NewServlet</servlet-name>
+        <servlet-class>NewServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>MyServlet</servlet-name>
+        <url-pattern>/MyServlet</url-pattern>
+    </servlet-mapping>
+    <servlet-mapping>
+        <servlet-name>NewServlet</servlet-name>
+        <url-pattern>/NewServlet</url-pattern>
+    </servlet-mapping>
+</web-app>

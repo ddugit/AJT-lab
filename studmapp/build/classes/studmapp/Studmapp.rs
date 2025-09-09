@@ -1,0 +1,2 @@
+Studmapp.Studmapp
+Studmapp.Student
